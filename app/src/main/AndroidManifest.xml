@@ -13,7 +13,6 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-            <!-- File manager se direct PDF kholne ke liye -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
@@ -22,3 +21,4 @@
         </activity>
     </application>
 </manifest>
+
